@@ -1,0 +1,2 @@
+Esse arquivo foi criado pelo meu programa em C.
+
